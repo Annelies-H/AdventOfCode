@@ -243,7 +243,11 @@ __marimo__/
 2025_python/inputs/
 2025_python/.venv/
 
-
+# Advent of Code 2026 (python)
+2026_python/tests/.pytest_cache/
+2026_python/tests/inputs/
+2026_python/inputs/
+2026_python/.venv/
 
 input/
 

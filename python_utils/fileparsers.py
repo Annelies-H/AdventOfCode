@@ -41,3 +41,23 @@ def parse_string(filepath: str) -> str:
             result += line.strip('\n')
             line = f.readline()
     return result
+
+def parse_list(filepath: str) -> list[str]:
+    with open(filepath, 'r') as f:
+        line = f.readline()
+        result = []
+        while line:
+            row = line.strip()
+            result.append(row)
+            line = f.readline()
+    return result
+
+def parse_int_list(filepath: str) -> list[int]:
+    with open(filepath, 'r') as f:
+        line = f.readline()
+        result = []
+        while line:
+            row = line.strip()
+            result.append(int(row))
+            line = f.readline()
+    return result
