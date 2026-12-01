@@ -1,6 +1,6 @@
 from unittest import TestCase
 
-from utils.grids import *
+from python_utils.grids import *
 
 
 class TestCoordinate():

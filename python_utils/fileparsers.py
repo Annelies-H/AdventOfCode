@@ -1,4 +1,4 @@
-from utils.grids import ArrayGrid
+from python_utils.grids import ArrayGrid
 
 
 def parse_map(filepath: str) -> list[list[str]]:

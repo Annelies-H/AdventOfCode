@@ -1,6 +1,6 @@
 from collections import namedtuple
 
-from utils.fileparsers import parse_int_map
+from python_utils.fileparsers import parse_int_map
 
 Coordinate = namedtuple("Coordinates", ["x", "y"])
 

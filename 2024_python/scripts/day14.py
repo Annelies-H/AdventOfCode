@@ -1,4 +1,4 @@
-from utils.grids import Coordinate, Velocity, Grid
+from python_utils.grids import Coordinate, Velocity, Grid
 
 
 class Robot:

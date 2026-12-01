@@ -1,5 +1,5 @@
-from utils.fileparsers import parse_string, parse_arraygrid
-from utils.grids import Direction, Coordinate
+from python_utils.fileparsers import parse_string, parse_arraygrid
+from python_utils.grids import Direction
 
 class Warehouse:
 
