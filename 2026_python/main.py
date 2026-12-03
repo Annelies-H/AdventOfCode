@@ -1,6 +1,6 @@
 # This is a sample Python script.
 #from scripts import day01
-from scripts import day01
+from scripts import day01, day02
 
 
 # Press Shift+F10 to execute it or replace it with your code.
@@ -14,9 +14,11 @@ def print_hi(name):
 
 # Press the green button in the gutter to run the script.
 if __name__ == '__main__':
-    print("Hello, welcome to year 2025!")
-    print("Day 1 part 1: " + str(day01.part_one()))
-    print("Day 1 part 2: " + str(day01.part_two()))
+    print("Hello, welcome to year 2026!")
+    #print("Day 1 part 1: " + str(day01.part_one()))
+    #print("Day 1 part 2: " + str(day01.part_two()))
+    print("Day 2 part 1: " + str(day02.part_one()))
+    #print("Day 2 part 2: " + str(day02.part_two()))
 
 
 
