@@ -22,3 +22,13 @@ def part_one(filepath="./inputs/day02.txt") -> int:
     sequence = "roygbv"
     programme = parse_string(filepath)
     return total_distance(sequence=sequence, programme=programme)
+
+def part_two(filepath="./inputs/day02.txt") -> int:
+    """
+    all colours are present in the sequence
+    when ordered on colour the furthest is always 6 distance
+    unless its the last one and it goes to the next colour 5 distance away
+    """
+    sequence = "roygbv"
+    programme = parse_string(filepath)
+    return 6 * len(programme) - len(sequence) + 1

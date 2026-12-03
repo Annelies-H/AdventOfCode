@@ -18,7 +18,7 @@ if __name__ == '__main__':
     #print("Day 1 part 1: " + str(day01.part_one()))
     #print("Day 1 part 2: " + str(day01.part_two()))
     print("Day 2 part 1: " + str(day02.part_one()))
-    #print("Day 2 part 2: " + str(day02.part_two()))
+    print("Day 2 part 2: " + str(day02.part_two()))
 
 
 
