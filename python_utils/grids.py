@@ -150,18 +150,13 @@ class ArrayGrid(Grid):
     2D array grid which always has the origin (top left) at 0,0
     Requires an initial grid containing an array of arrays
     """
-    def __init__(self, initial_grid: list[list[Any]], *args, **kwargs):
-        x_min = 0
-        y_min = 0
-        x_max = len(initial_grid[0]) - 1
-        y_max = len(initial_grid) - 1
-
-        # set boundaries
-        self.min = Coordinate(x=0, y=0)
-        self.max = Coordinate(x=x_max, y=y_max)
-
-        # set grid
-        self.grid = initial_grid
+    def __init__(self, initial_grid: list[list[Any]], default_cell: Any = None):
+        super().__init__(
+            width=len(initial_grid[0]),
+            height=len(initial_grid),
+            initial_grid=initial_grid,
+            default_cell=default_cell,
+        )
 
     def set_cell(self, coord: Coordinate, value: Any):
         if self.out_of_bounds(coord):
@@ -193,6 +188,7 @@ class DictionaryGrid(Grid):
         super().__init__(*args, **kwargs)
         if not self.grid:
             self.grid = {}
+            
     def set_cell(self, coord: Coordinate, value: Any):
         if self.out_of_bounds(coord):
             raise OutOfBoundsException
